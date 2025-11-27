@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="SurgMLLMBench project page">
+  <meta name="keywords" content="Surgical video understanding, multimodal LLM, benchmark dataset">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SurgMLLMBench</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">SurgMLLMBench</h1>
+            <h2 class="title is-3">: A Multimodal Large Language Model Benchmark Dataset<br> for Surgical Scene
+              Understanding</h2>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block">
+                Tae-Min Choi<sup>1</sup>,
+              </span>
+              <span class="author-block">
+                Tae Kyeong Jeong<sup>2,*</sup>,
+              </span>
+              <span class="author-block">
+                Garam Kim<sup>2,*</sup>,
+              </span>
+              <span class="author-block">
+                Jaemin Lee<sup>3</sup>,
+              </span>
+              <span class="author-block">
+                Yeongyoon Koh<sup>4</sup>,
+              </span>
+              <span class="author-block">
+                In Cheul Choi<sup>4</sup>,
+              </span>
+              <span class="author-block">
+                Jae-Ho Chung<sup>3</sup>,
+              </span>
+              <span class="author-block">
+                Jong Woong Park<sup>4</sup>,
+              </span>
+              <span class="author-block">
+                <a href="http://sites.google.com/view/harilab" target="_blank" rel="noopener noreferrer">Juyoun
+                  Park</a><sup>2,†</sup>
+              </span>
+            </div>
+
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup>Samsung Research,</span>
+              <span class="author-block"><sup>2</sup>Center for Humanoid Research, Korea Institute of Science and
+                Technology,</span>
+              <span class="author-block"><sup>3</sup>Department of plastic surgery, College of medicine, Korea
+                University,</span>
+              <span class="author-block"><sup>4</sup>Department of orthopedic surgery, College of medicine, Korea
+                University</span>
+            </div>
+
+            <div class="is-size-6 publication-authors">
+              <span class="author-block"><sup>*</sup>Equal contribution,</span>
+              <span class="author-block"><sup>†</sup>Corresponding author.</span>
+            </div>
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- PDF Link. -->
+                <span class="link-block">
+                  <a href="https://arxiv.org/pdf/2511.21339" class="external-link button is-normal is-rounded is-dark"
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://arxiv.org/abs/2511.21339" class="external-link button is-normal is-rounded is-dark"
+                    target="_blank" rel="noopener noreferrer">
+                    <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                    </span>
+                    <span>arXiv</span>
+                  </a>
+                </span>
+                <!-- Video Link. -->
+                <!--
+              <span class="link-block">
+                <a href="https://www.youtube.com/watch?v="
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span>
+              -->
+                <!-- Code Link. -->
+                <!--
+              <span class="link-block">
+                <a href="https://github.com/"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              -->
+                <!-- Dataset Link. -->
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/KIST-HARILAB/SurgMLLMBench"
+                    class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener noreferrer">
+                    <span class="icon">
+                      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face"
+                        style="width:20px; vertical-align:middle;">
+                    </span>
+                    <span>SurgMLLMBench Dataset (coming soon)</span>
+                  </a>
+                </span>
+                <span class="link-block">
+                  <a href="https://huggingface.co/datasets/KIST-HARILAB/MAVIS"
+                    class="external-link button is-normal is-rounded is-dark" target="_blank" rel="noopener noreferrer">
+                    <span class="icon">
+                      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face"
+                        style="width:20px; vertical-align:middle;">
+                    </span>
+                    <span>MAVIS Dataset (coming soon)</span>
+                  </a>
+                </span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero teaser">
+    <div class="container is-max-desktop">
+      <div class="hero-body">
+        <!--
+      <video id="teaser" autoplay muted loop playsinline height="100%">
+        <source src="./static/videos/"
+                type="video/mp4">
+      </video>
+      -->
+        <div style="text-align: center;">
+          <img src="./static/images/surgmllmbench_overview.png" class="teaser-image" alt="Teaser image."
+            style="width:90%; height:auto;" />
+        </div>
+        <h2 class="subtitle has-text-justified">
+          <b>SurgMLLMBench:</b> a benchmark for training and evaluating interactive multimodal LLMs in surgical scene
+          understanding with pixel-level instrument segmentation across diverse surgical domains, including the newly
+          proposed <b>Micro-surgical Artificial Vascular anastomosIS (MAVIS)</b> dataset.
+        </h2>
+        <h2 class="subtitle has-text-justified">
+          Through taxonomy alignment, label unification, and VQA annotation, datasets are consolidated into a unified
+          multimodal framework. On the right, the template-based question generator illustrates four query types used to
+          create structured VQA pairs.
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-grey">
+    <div class="container is-max-desktop">
+      <!-- Abstract. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Abstract</h2>
+          <div class="content has-text-justified">
+            <p>
+              Recent advances in multimodal large language models (LLMs) have highlighted their potential for medical
+              and surgical applications. However, existing surgical datasets predominantly adopt a Visual Question
+              Answering (VQA) format with heterogeneous taxonomies and lack support for pixel-level segmentation,
+              limiting consistent evaluation and applicability. We present SurgMLLMBench, a unified multimodal benchmark
+              explicitly designed for developing and evaluating interactive multimodal LLMs for surgical scene
+              understanding, including the newly collected Micro-surgical Artificial Vascular anastomosIS (MAVIS)
+              dataset. It integrates pixel-level instrument segmentation masks and structured VQA annotations across
+              laparoscopic, robot-assisted, and micro-surgical domains under a unified taxonomy, enabling comprehensive
+              evaluation beyond traditional VQA tasks and richer visual–conversational interactions. 
+            </p>
+            <!--
+          <p>
+            ...
+          </p>
+          <p>
+            ...
+          </p>
+          -->
+          </div>
+        </div>
+      </div>
+      <!--/ Abstract. -->
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Data collection. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Data Collection</h2>
+          <img src="./static/images/dataset_comparison.png" class="data-comparison" alt="Data comparison image." 
+            style="width:80%; height:auto;" />
+          <div class="content has-text-justified">
+            <p>
+              We construct an integrated benchmark dataset for training multimodal LLMs including five widely used
+              surgical video datasets and a newly generated MAVIS
+              dataset. SurgMLLMBench covers diverse
+              procedures and clinical domains: Laparoscopic Surgery (LS), Robot-Assisted Surgery (RAS), and
+              Micro-Surgical Training
+              procedures (MST).
+            </p>
+            <p>
+              To standardize existing datasets with varying resolutions, frame rates, annotation formats, and task
+              definitions, all videos and annotations were integrated into a unified structure.
+            </p>
+            <ul>
+              <li><strong>Frame-level conversion:</strong> All videos were converted into frame-level representations.
+              </li>
+              <li><strong>Harmonized annotations:</strong> Designed a COCO-style metadata schema to unify annotation
+                information across datasets.</li>
+              <li><strong>Frame fields:</strong> Each frame contains <code>video_id</code>, <code>frame_id</code>,
+                <code>stage</code>, <code>phase</code>, <code>step</code>, <code>instrument_action</code>, and
+                <code>segmentation</code>; missing entries are left blank for consistency.
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+      <!--/ Data collection. -->
+    </div>
+  </section>
+
+  <section class="section-grey">
+    <div class="container is-max-desktop">
+      <!-- Data collection. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">MAVIS Dataset</h2>
+          <img src="./static/images/mavis_overview.png" class="data-comparison" alt="Data comparison image." />
+          <div class="content has-text-justified">
+            <p>
+              The MAVIS dataset contains the entire sequence of both anterior and posterior anastomosis of an artificial
+              vessel
+              within a single video. Each procedure is hierarchically annotated following a stage–phase–step workflow
+              structure. The MAVIS dataset is the first to include the Stage attribute, providing a more detailed
+              representation of the surgical workflow.
+            </p>
+            <p>
+              It comprises 19 videos of artificial vascular anastomosis procedures performed by three expert
+              micro-surgeons. The dataset includes recordings of 1 mm artificial vessel anastomosis procedures.
+            </p>
+          </div>
+
+        </div>
+      </div>
+      <!--/ Data collection. -->
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container is-max-desktop">
+      <!-- Data annotation. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">VQA Prompt Generation</h2>
+          <img src="./static/images/vqa_anno_ex.png" class="data-comparison" alt="Data comparison image."
+            style="width:80%; height:auto;" />
+          <div class="content has-text-justified">
+            <p>
+              Each frame was paired with one of roughly ten fixed prompt templates, uniformly sampled across five
+              categories:
+            </p>
+            <ul>
+              <li><strong>Workflow queries:</strong> “Which stage, phase, and step are shown?”</li>
+              <li><strong>Instrument count queries:</strong> “How many surgical tools are visible?”</li>
+              <li><strong>Instrument type queries:</strong> “Which instruments are present?”</li>
+              <li><strong>Instrument action queries:</strong> “What action is the needle holder performing?”</li>
+              <li><strong>Dataset source queries:</strong> “What is the source of this dataset?”</li>
+            </ul>
+            <p>
+              A template-based VQA approach was used instead of generative models to ensure precise, consistent, and
+              reproducible annotations for surgical workflow and instrument counting tasks, supporting stable multimodal
+              training in SurgMLLMBench.
+            </p>
+          </div>
+
+        </div>
+      </div>
+      <!--/ Data annotation. -->
+    </div>
+  </section>
+
+  <section class="section-grey">
+    <div class="container is-max-desktop">
+      <!-- Evaluation. -->
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          <h2 class="title is-3">Evaluation Results</h2>
+
+          <img src="./static/images/eval_results.png" class="data-comparison" alt="Data comparison image."
+            style="width:80%; height:auto;" />
+          <div class="content has-text-justified">
+            <p>
+              The figure demonstrates that a single model instruction-tuned on the full SurgMLLMBench corpus (denoted with <sup>&sect;</sup> ) achieves
+              competitive performance across diverse surgical datasets, despite not being optimized for any specific
+              domain.
+              Notably, the findings highlight the effectiveness of SurgMLLMBench in facilitating the development of a
+              single model that can perform interactive VQA across multiple surgical domains.
+            </p>
+          </div>
+
+          <img src="./static/images/vis_reults.png" class="data-comparison" alt="Data comparison image."
+            style="width:90%; height:auto;" />
+          <div class="content has-text-justified">
+            <p>
+              LLaVa instruction-tuned on SurgMLLMBench tends to exhibit lower action prediction accuracy. This degradation arises
+              from the imbalanced task distribution within the benchmark. Consequently, the model often conflates
+              semantically related actions across datasets, where functionally similar gestures are expressed under
+              different naming conventions (Figure (c) above). We argue that this imbalance reduces numerical accuracy,
+              even when the predicted actions remain contextually valid.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!--/ Evaluation. -->
+
+      <!-- Paper video. -->
+      <!--
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Video</h2>
+        <div class="publication-video">
+          <iframe src="https://www.youtube.com/embed/"
+                  frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+    -->
+      <!--/ Paper video. -->
+    </div>
+  </section>
+
+
+  <!--
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>@article{
+}</code></pre>
+    </div>
+  </section>
+  -->
+
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <div class="bibtex-block"
+        style="position: relative; background-color: #f5f5f5; padding: 8px; border-radius: 8px;">
+        <pre><code id="bibtex-code">
+@misc{choi2025surgmllmbenchmultimodallargelanguage,
+      title={SurgMLLMBench: A Multimodal Large Language Model Benchmark Dataset for Surgical Scene Understanding}, 
+      author={Tae-Min Choi and Tae Kyeong Jeong and Garam Kim and Jaemin Lee and Yeongyoon Koh and In Cheul Choi and Jae-Ho Chung and Jong Woong Park and Juyoun Park},
+      year={2025},
+      eprint={2511.21339},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2511.21339}, 
+}</code></pre>
+        <button id="copy-btn" style="
+          position: absolute; 
+          top: 10px; 
+          right: 10px; 
+          padding: 4px 12px; 
+          font-size: 0.85rem; 
+          cursor: pointer;
+          border-radius: 4px;
+          border: none;
+          background-color: #333;
+          color: #fff;
+          transition: background-color 0.3s;
+        ">
+          Copy
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const copyBtn = document.getElementById("copy-btn");
+    const bibtexCode = document.getElementById("bibtex-code");
+    copyBtn.addEventListener("click", () => {
+      navigator.clipboard.writeText(bibtexCode.innerText).then(() => {
+        // 버튼 색상 변경 + 텍스트 변경
+        copyBtn.textContent = "Copied!";
+        copyBtn.style.backgroundColor = "#28a745"; // 녹색
+        // 1.5초 후 원래 상태로 복원
+        setTimeout(() => {
+          copyBtn.textContent = "Copy";
+          copyBtn.style.backgroundColor = "#333";
+        }, 1500);
+      });
+    });
+  </script>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content">
+            <p>
+              This page was built using a template adapted from the <a rel="template"
+                href="https://nerfies.github.io/">Nerfies</a> project page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
